@@ -4,3 +4,6 @@ El objetivo principal del diagrama es proporcionar una guía clara y concisa que
 
 
 ![Diagrama de flujo](https://github.com/user-attachments/assets/17063e6c-f0bf-4976-b672-212c1ad1b447)
+
+
+Para más información, contacta al application owner, Michel Arellano.
